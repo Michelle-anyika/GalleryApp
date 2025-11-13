@@ -1,0 +1,15 @@
+spring:
+  application.name=GalleryApp
+server:
+  port: 9090
+
+cloudinary:
+  cloud_name: ${cloudinary.cloud_name}
+  api_key: ${cloudinary.api_key}
+  api_secret: ${cloudinary.api_secret}
+
+  data:
+    mongodb:
+      database: GalleryDB
+      host: localhost
+      port: 27017
